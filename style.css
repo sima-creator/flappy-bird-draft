@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+#input {
+    width: 200px;
+    height: 40px;
+}
+
+#input-1 {
+    width: 200px;
+    height: 40px;
+}
+
+#input-2 {
+    width: 200px;
+    height: 40px;
+}
+
+#input::placeholder {
+    text-align: center;
+}
+
+#input-1::placeholder {
+    text-align: center;
+}
+
+#input-2::placeholder {
+    text-align: center;
+}
+
+#btn {
+    width: 180px;
+    height: 40px;
+}
+
+#error {
+    color: red;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    width: 85vw;
+}
